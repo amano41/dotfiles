@@ -79,6 +79,7 @@ $packages = @(
 	"gow",
 	"grex",
 	"gsudo",
+	"hub",
 	"imagemagick",
 	"innounp",
 	"jq",
@@ -94,6 +95,7 @@ $packages = @(
 	"sd",
 	"starship",
 	"uutils-coreutils",
+	"win32yank",
 	"zoxide"
 )
 
@@ -122,7 +124,7 @@ $packages = @(
 	"everything",
 	"fastcopy",
 	"greenshot",
-	"keypirinha",
+	"hwmonitor",
 	"mpc-be",
 	"obs-studio",
 	"obsidian",
@@ -130,6 +132,7 @@ $packages = @(
 	"putty",
 	"quicklook",
 	"rapidee",
+	"registry-finder",
 	"rstudio",
 	"shiba",
 	"sumatrapdf",
@@ -162,12 +165,10 @@ $packages = @(
 	"massigra",
 	"mery",
 	"rapture",
-	"registry-finder",
 	"sizer",
 	"sylphyhorn-plus",
 	"trayvolume",
 	"tresgrep",
-	"win32yank",
 	"winmerge-jp",
 	"xdoc2txt"
 )
