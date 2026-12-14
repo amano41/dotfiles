@@ -1,0 +1,16 @@
+# As/R のレジストリ設定を復元する
+# asr.reg: {{ include "dot_local/share/asr/encrypted_asr.reg.age" | sha256sum }}
+
+$ErrorActionPreference = "Stop"
+
+$regFile = Join-Path $HOME ".local/share/asr/asr.reg"
+
+if (-not (Test-Path -LiteralPath $regFile -PathType Leaf)) {
+    throw "Registry file not found: $regFile"
+}
+
+reg.exe import $regFile
+
+if ($LASTEXITCODE -ne 0) {
+    throw "Registry import failed (exit code $LASTEXITCODE)."
+}

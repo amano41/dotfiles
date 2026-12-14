@@ -15,4 +15,8 @@ if (-not (Test-Path -LiteralPath $asrDir -PathType Container)) {
     throw "As/R directory not found: $asrDir"
 }
 
+if (Test-Path -LiteralPath $barDir) {
+    Remove-Item -LiteralPath $barDir -Recurse -Force
+}
+
 Expand-Archive -LiteralPath $archive -DestinationPath $barDir -Force
